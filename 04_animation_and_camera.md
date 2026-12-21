@@ -1,0 +1,1 @@
+Animate the storyboard using the verified timing. Prioritize matching shot duration, pose timing, camera framing, movement direction, and cut points. Use restrained motion; do not add gratuitous zooms, shake, particles, or transitions. Keep character scale and screen position consistent with the reference. Deliver an editable scene/project structure and a shot-by-shot render.

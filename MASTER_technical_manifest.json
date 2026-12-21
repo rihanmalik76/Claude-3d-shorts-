@@ -1,0 +1,16 @@
+{
+  "master_target": "references/MASTER_cashiers_lottery_reference.mp4",
+  "metadata": {
+    "duration_seconds": 57.839501,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "frame_count_approx": 1735,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 44100,
+    "audio_channels": 2
+  },
+  "analysis_scope": "Technical metadata plus visual contact sheet sampled at 1 frame per second. Detailed frame-accurate cut/caption/audio analysis is required before production.",
+  "important": "Do not blend The Spike Effect style into this target."
+}

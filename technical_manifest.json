@@ -1,0 +1,25 @@
+{
+  "reference_A": {
+    "file": "references/the_spike_effect_reference.mp4",
+    "duration_seconds": 60.254,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 44100,
+    "audio_channels": 2
+  },
+  "reference_B": {
+    "file": "references/cashiers_lottery_reference.mp4",
+    "duration_seconds": 57.84,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 44100,
+    "audio_channels": 2
+  },
+  "note": "Durations in this manifest are rounded from container metadata. Contact sheets are sampled visual aids, not full shot-by-shot analysis."
+}
